@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23c2410c'/%3E%3Cpath d='M12 16h40L36 34v14l-8 5V34z' fill='%23fff'/%3E%3Cpath d='M10 54L54 10' stroke='%23c2410c' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M10 54L54 10' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>فیلترنامه | تاریخچه فیلترینگ در ایران</title>
+<meta name="claude:search" content="خط زمانی تعاملی تاریخچه فیلترینگ و قطع اینترنت در ایران از ۱۳۷۲ تا ۱۴۰۵. هر رویداد با تاریخ شمسی و میلادی، دسته‌بندی و فیلتر نمایش دارد و منابع در پایین صفحه آمده است. شبیه یک تایم‌لاین رسانه‌ای فارسی.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --text: #1c1b19;
+  --muted: #6d6a63;
+  --line: #d9d6cc;
+  --accent: #c2410c;
+  --c-law: #2563eb;
+  --c-block: #c2410c;
+  --c-cut: #b91c1c;
+  --c-open: #15803d;
+  --shadow: 0 8px 28px rgba(28, 27, 25, 0.07);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12110f;
+    --surface: #1b1a17;
+    --text: #efede6;
+    --muted: #a09c91;
+    --line: #34322c;
+    --accent: #fb923c;
+    --c-law: #60a5fa;
+    --c-block: #fb923c;
+    --c-cut: #f87171;
+    --c-open: #4ade80;
+    --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12110f;
+  --surface: #1b1a17;
+  --text: #efede6;
+  --muted: #a09c91;
+  --line: #34322c;
+  --accent: #fb923c;
+  --c-law: #60a5fa;
+  --c-block: #fb923c;
+  --c-cut: #f87171;
+  --c-open: #4ade80;
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  font-family: "Vazirmatn", Tahoma, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+  min-height: 100vh;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--bg);
+  z-index: 10;
+}
+.hero {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 88px 24px 48px;
+  text-align: center;
+}
+.hero .eyebrow {
+  display: inline-block;
+  padding: 4px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  font-family: "Lalezar", "Vazirmatn", sans-serif;
+  font-weight: 400;
+  line-height: 1.3;
+}
+.hero h1 span { color: var(--accent); }
+.hero p {
+  max-width: 560px;
+  margin: 18px auto 0;
+  color: var(--muted);
+  font-weight: 300;
+  font-size: 1.05rem;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 24px;
+  min-width: 130px;
+}
+.stat b { display: block; font-size: 1.7rem; font-weight: 800; color: var(--accent); line-height: 1.5; }
+.stat small { color: var(--muted); font-size: 0.8rem; }
+.filters {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.chip {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 5px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.chip:hover { border-color: var(--accent); }
+.chip.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+.timeline {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 50%;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--line) 6%, var(--line) 94%, transparent);
+}
+.event {
+  position: relative;
+  width: 50%;
+  padding: 0 0 36px 36px;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.event.show { opacity: 1; transform: none; }
+.event.hidden { display: none; }
+.event:nth-child(even) {
+  margin-right: 50%;
+  padding: 0 36px 36px 0;
+}
+.event::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--tone);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--tone);
+}
+.event:nth-child(even)::before { left: auto; right: -8px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--tone);
+}
+.date { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.date strong { font-size: 1.5rem; font-weight: 800; color: var(--tone); line-height: 1.5; }
+.date span { color: var(--muted); font-size: 0.85rem; direction: ltr; }
+.card h3 { font-size: 1.1rem; font-weight: 600; margin: 4px 0 6px; }
+.card p { color: var(--muted); font-size: 0.95rem; font-weight: 300; }
+.tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 1px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--tone);
+  border: 1px solid var(--tone);
+}
+.hero { background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 65%); }
+.card { transition: transform 0.25s ease; }
+.card:hover { transform: translateY(-3px); }
+.date svg { width: 20px; height: 20px; margin-inline-start: auto; stroke: var(--tone); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.more { display: inline-block; margin-top: 10px; margin-inline-start: 10px; font-size: 0.82rem; color: var(--tone); text-decoration: none; font-weight: 600; }
+.more:hover { text-decoration: underline; }
+.spot { max-width: 980px; margin: 0 auto; padding: 56px 24px; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
+.spot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+.spot .badge { display: inline-block; padding: 2px 14px; border-radius: 999px; background: var(--c-block); color: var(--bg); font-size: 0.78rem; font-weight: 600; }
+.spot h2 { font-family: "Lalezar", "Vazirmatn", sans-serif; font-weight: 400; font-size: 2.3rem; line-height: 1.5; margin: 8px 0 4px; }
+.spot p { color: var(--muted); margin-top: 10px; font-size: 0.95rem; font-weight: 300; }
+.spot .note { border-inline-start: 3px solid var(--accent); padding-inline-start: 14px; font-size: 0.85rem; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.links a { padding: 4px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; font-size: 0.82rem; transition: border-color 0.2s; }
+.links a:hover { border-color: var(--accent); }
+.shot { filter: drop-shadow(var(--shadow)); }
+.shot svg { width: 100%; height: auto; display: block; }
+.s-win { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+.s-bar { fill: var(--bg); }
+.s-pill { fill: var(--surface); stroke: var(--line); }
+.s-ink { fill: var(--text); font-family: "Vazirmatn", sans-serif; }
+.s-dim { fill: var(--muted); font-family: "Vazirmatn", sans-serif; }
+.s-red { fill: var(--c-cut); }
+.s-lines { stroke: var(--line); stroke-width: 6; stroke-linecap: round; }
+@media (max-width: 720px) { .spot-grid { grid-template-columns: 1fr; } }
+.sources {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  border-top: 1px solid var(--line);
+}
+.sources h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 6px; }
+details { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+summary { cursor: pointer; color: var(--tone); font-weight: 600; font-size: 0.88rem; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+ "; }
+details[open] summary::before { content: "− "; }
+details p { margin-top: 8px; font-size: 0.9rem; }
+.tools { border-radius: 12px; background: var(--bg); border: 1px solid var(--line); padding: 8px 12px; }
+.tools b { color: var(--text); font-weight: 600; }
+.legal { margin-top: 18px; font-size: 0.85rem; color: var(--muted); border-inline-start: 3px solid var(--c-cut); padding-inline-start: 14px; }
+.story { max-width: 820px; margin: 0 auto; }
+.chron { list-style: none; padding: 0; margin: 24px 0 0; border-inline-start: 2px solid var(--line); }
+.chron li { position: relative; padding: 2px 20px 14px 0; padding-inline-start: 20px; padding-inline-end: 0; font-size: 0.9rem; color: var(--muted); }
+.chron li::before { content: ""; position: absolute; inset-inline-start: -6px; top: 10px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.chron b { display: block; color: var(--text); font-weight: 600; }
+.tiers { margin: 22px 0 6px; }
+.sources > p { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+.sources ul { list-style: none; padding: 0; display: grid; gap: 10px; }
+.sources li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 18px;
+  font-size: 0.92rem;
+}
+.sources a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.sources a:hover { text-decoration: underline; }
+.sources li span { display: block; color: var(--muted); font-size: 0.8rem; direction: ltr; text-align: right; overflow-wrap: anywhere; }
+footer {
+  text-align: center;
+  padding: 36px 20px 48px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+footer b { color: var(--text); font-weight: 800; letter-spacing: 0.02em; }
+@media (max-width: 720px) {
+  .timeline::before { right: 28px; }
+  .event, .event:nth-child(even) {
+    width: 100%;
+    margin-right: 0;
+    padding: 0 56px 28px 0;
+  }
+  .event::before, .event:nth-child(even)::before { left: auto; right: 21px; }
+  .hero { padding-top: 64px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .event { transition: none; opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">تاریخچه فیلترینگ و قطع اینترنت در ایران</div>
+  <h1>فیلتر<span>نامه</span></h1>
+  <p>سفری به ترتیب زمانی، از نخستین اتصال ایران به اینترنت تا خاموشی‌های سراسری سال‌های ۱۴۰۴ و ۱۴۰۵.</p>
+  <div class="stats">
+    <div class="stat"><b>۳۳+</b><small>سال تاریخ</small></div>
+    <div class="stat"><b id="count">۱۸</b><small>رویداد کلیدی</small></div>
+    <div class="stat"><b>۸۸</b><small>روز بزرگ‌ترین قطعی</small></div>
+  </div>
+</header>
+
+<nav class="filters" id="filters" aria-label="فیلتر دسته‌ها"></nav>
+<main class="timeline" id="timeline"></main>
+
+<section class="spot" id="emrooz">
+  <div class="spot-grid">
+    <figure class="shot" aria-label="تصویرسازی صفحه مسدود‌شده emrooz.ws">
+      <svg viewBox="0 0 480 310" role="img">
+        <rect class="s-win" x="8" y="8" width="464" height="294" rx="16"/>
+        <path class="s-bar" d="M9 24a15 15 0 0 1 15-15h432a15 15 0 0 1 15 15v34H9z"/>
+        <circle class="s-red" cx="34" cy="34" r="6"/><circle cx="54" cy="34" r="6" fill="#d6a21e"/><circle cx="74" cy="34" r="6" fill="#3d9a5b"/>
+        <rect class="s-pill" x="110" y="20" width="340" height="28" rx="14"/>
+        <text class="s-dim" x="130" y="39" font-size="13" direction="ltr">http://www.emrooz.ws/</text>
+        <g transform="translate(240 128)"><circle class="s-red" r="40" opacity="0.14"/><circle r="28" fill="none" stroke="var(--c-cut)" stroke-width="5"/><path d="M-20 -20L20 20" stroke="var(--c-cut)" stroke-width="5" stroke-linecap="round"/></g>
+        <text class="s-ink" x="240" y="208" font-size="19" font-weight="600" text-anchor="middle" direction="rtl">دسترسی به این سایت ممکن نیست</text>
+        <text class="s-dim" x="240" y="234" font-size="12.5" text-anchor="middle" direction="rtl">تصویرسازی؛ بازسازی مفهومی از یک صفحه مسدود‌شده</text>
+        <path class="s-lines" d="M150 262h180M180 280h120"/>
+      </svg>
+    </figure>
+    <div>
+      <span class="badge">داستان یک فیلتر</span>
+      <h2>emrooz.ws؛ نخستین سایت اصلاح‌طلب فیلترشده</h2>
+      <p>«امروز» را افرادی نزدیک به جناح پیشروی اصلاح‌طلبان راه‌اندازی کردند. این سایت به یکی از کانون‌های نقد محافظه‌کاران حاکم تبدیل شد و چون صاحبانش به دولت وقت نزدیک بودند، خبرهای دست‌اول و انحصاری منتشر می‌کرد.</p>
+      <p>در ژانویه ۲۰۰۴، یعنی چند هفته پیش از انتخابات مجلس، قوه قضاییه فیلتر آن را دستور داد. وزیر ارتباطات وجود فهرست فیلتر را انکار کرد و مدافعان سایت می‌گفتند قانونی برای محدودسازی اینترنت وجود ندارد.</p>
+      <p>سعید مرتضوی، دادستان وقت تهران، در ۲۳ فوریه ۲۰۰۴ خبر از تعطیلی کامل سایت داد. به گزارش گزارشگران بدون مرز، سایت از ابتدای سال در ایران مسدود بود اما از خارج کشور باز می‌شد. در دسامبر ۲۰۰۵ هم ۱۳ نماینده در نامه‌ای به رئیس‌جمهور خواستار رفع فیلتر «امروز» و دو سایت خبری دیگر شدند.</p>
+      <p class="note">توجه: ادعای «نخستین» برگرفته از گزارش رادیو فردا است و به نخستین سایت اصلاح‌طلبی اشاره دارد که در داخل ایران مسدود شد، نه نخستین سایت فیلترشده در مطلق.</p>
+      <div class="links">
+        <a href="https://www.rferl.org/a/1051161.html" target="_blank" rel="noopener">رادیو فردا، ژانویه ۲۰۰۴</a>
+        <a href="https://www.rferl.org/a/1342671.html" target="_blank" rel="noopener">گزارش ایران، ۱۹ ژانویه ۲۰۰۴</a>
+        <a href="https://rsf.org/en/conservatives-muzzle-internet-during-elections" target="_blank" rel="noopener">گزارشگران بدون مرز</a>
+        <a href="https://globalvoices.org/2005/12/21/iran-more-sites-filtered/" target="_blank" rel="noopener">Global Voices، دسامبر ۲۰۰۵</a>
+        <a href="https://web.archive.org/web/*/emrooz.ws" target="_blank" rel="noopener">بایگانی اینترنت</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spot" id="peyvandha">
+  <div class="spot-grid">
+    <figure class="shot" aria-label="تصویرسازی صفحه پیوندها">
+      <svg viewBox="0 0 480 330" role="img">
+        <rect class="s-win" x="8" y="8" width="464" height="314" rx="16"/>
+        <path class="s-bar" d="M9 24a15 15 0 0 1 15-15h432a15 15 0 0 1 15 15v34H9z"/>
+        <circle class="s-red" cx="34" cy="34" r="6"/><circle cx="54" cy="34" r="6" fill="#d6a21e"/><circle cx="74" cy="34" r="6" fill="#3d9a5b"/>
+        <rect class="s-pill" x="110" y="20" width="340" height="28" rx="14"/>
+        <text class="s-dim" x="130" y="39" font-size="13" direction="ltr">peyvandha.ir</text>
+        <text class="s-ink" x="240" y="92" font-size="20" font-weight="600" text-anchor="middle" direction="rtl">سال نو مبارک</text>
+        <text class="s-dim" x="240" y="118" font-size="13" text-anchor="middle" direction="rtl">دسترسی به سایت درخواستی مجاز نیست</text>
+        <g fill="none" stroke="var(--line)" stroke-width="1.5">
+          <rect x="34" y="140" width="122" height="56" rx="10"/><rect x="179" y="140" width="122" height="56" rx="10"/><rect x="324" y="140" width="122" height="56" rx="10"/>
+          <rect x="34" y="212" width="122" height="56" rx="10"/><rect x="179" y="212" width="122" height="56" rx="10"/><rect x="324" y="212" width="122" height="56" rx="10"/>
+        </g>
+        <path class="s-lines" d="M60 168h70M205 168h70M350 168h70M60 240h70M205 240h70M350 240h70"/>
+        <text class="s-dim" x="240" y="300" font-size="12" text-anchor="middle" direction="rtl">بازسازی مفهومی؛ فهرست معرفی سایت‌های ایرانی</text>
+      </svg>
+    </figure>
+    <div>
+      <span class="badge">داستان دو</span>
+      <h2>«پیوندها»؛ صفحه‌ای که جای سایت‌های بسته‌شده نشست</h2>
+      <p>پیش از آن، هر سایت مسدود با یک پیام خشک می‌شد. از فروردین ۱۳۸۹ کاربر به صفحه‌ای رسید که علاوه بر پیام نداشتن دسترسی، تبریک سال نو نمایش می‌داد و لینک ده‌ها سایت ایرانی را به کاربر می‌نشاند. ویکی‌پدیای فارسی آن را «نام یک وبگاه برای تغییر مسیر کاربران» تعریف می‌کند که مالک آن کارگروه تعیین مصادیق محتوای مجرمانه بود.</p>
+      <p>چون هر تلاش برای باز کردن سایت مسدود به همین صفحه می‌رسید، کمتر از یک سال بعد از راه‌اندازی به رتبه ۱۸ الکسا در ایران رسید و بالاترین جایگاهش رتبه چهارم بود. به نوشته ویکی‌پدیا، صفحه پس از ده ثانیه به‌صورت خودکار به صفحه‌ای قدیمی‌تر می‌رفت.</p>
+      <p>پایان این داستان هم جالب است: شرکت میزبان اعلام کرد به‌خاطر بدهی ۵ساله وزارت ارشاد، میزبانی سایت ممکن نیست و سایت غیرفعال شد. رتبه آن هم پس از فیلتر تلگرام در بهار ۱۳۹۷ و فراگیر شدن فیلترشکن به‌شدت افت کرد.</p>
+      <div class="links">
+        <a href="https://fa.wikipedia.org/wiki/%D8%B5%D9%81%D8%AD%D9%87_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%D9%87%D8%A7" target="_blank" rel="noopener">ویکی‌پدیا، صفحه پیوندها</a>
+        <a href="https://www.wikiwand.com/fa/%D8%B5%D9%81%D8%AD%D9%87_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%D9%87%D8%A7" target="_blank" rel="noopener">Wikiwand (با تصویر صفحه)</a>
+        <a href="https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%B3%D9%88%D8%B1_%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">سانسور اینترنت در ایران</a>
+        <a href="https://fa.m.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">اینترنت در ایران</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spot" id="siyanat">
+  <div class="story">
+    <span class="badge">داستان سه</span>
+    <h2>طرح صیانت؛ قانونی که چهار بار نام عوض کرد</h2>
+    <p>«طرح صیانت» نام معروف طرحی است که هدف اعلام‌شده‌اش سامان‌دهی پیام‌رسان‌های اجتماعی، پرکردن خلأ قانونی فضای مجازی و حمایت از تولیدات داخلی بود. منتقدان اما آن را تلاشی برای قانونی‌کردن محدودسازی دسترسی به اینترنت جهانی می‌دانستند؛ دویچه وله آن را با عنوان «حذف مردم ایران از دهکده جهانی» نقد کرد. نگرانی اصلی این بود که طبق نسخه‌های منتشرشده، کنترل نقاط تبادل اینترنت به نیروهای مسلح سپرده می‌شد، رادیو فردا هم از «نقش پررنگ نظامیان و ضبط داده‌های کاربران» نوشت.</p>
+    <p>موافقانش، از جمله نمایندگان ارائه‌دهنده، می‌گفتند بدون قانون مشخص، تصمیم‌های فضای مجازی در مصوبات پراکنده و ناکارآمد می‌ماند. نکته مهم این بود که با رأی به «اصل ۸۵»، بررسی طرح از صحن علنی مجلس به یک کمیسیون مشترک منتقل می‌شد که می‌توانست آن را به‌صورت آزمایشی تصویب کند. مرکز پژوهش‌های مجلس هم در نامه‌ای معایب طرح را بیش از مزایایش دانست.</p>
+    <ol class="chron">
+      <li><b>۱۳۹۶</b>مصوبه شورای عالی فضای مجازی درباره سیاست‌ها و الزامات پیام‌رسان‌ها، مبنای طرح شد.</li>
+      <li><b>مهر و آذر ۱۳۹۷</b>نخستین پیش‌نویس‌ها در مجلس دهم با عنوان «ساماندهی پیام‌رسان‌های اجتماعی» منتشر شد (منابع در تاریخ‌های دقیق اختلاف دارند).</li>
+      <li><b>تابستان ۱۳۹۹</b>در مجلس یازدهم با امضای حدود ۴۰ نماینده اعلام وصول شد.</li>
+      <li><b>تیر ۱۴۰۰</b>متن طرح منتشر و با اعتراض شدید روبه‌رو شد؛ نسخه اصلاح‌شده ۲۶ تیر آمد و مدعی شدند ۷۰ درصد تغییر کرده است.</li>
+      <li><b>مرداد ۱۴۰۰</b>مجلس موافقت کرد بررسی طرح طبق اصل ۸۵ قانون اساسی انجام شود.</li>
+      <li><b>۳۰ شهریور ۱۴۰۰</b>نام طرح به «حمایت از حقوق کاربران و خدمات پایه کاربردی» تغییر کرد.</li>
+      <li><b>مهر تا دی ۱۴۰۰</b>کمیسیون مشترک از ۱۸ مهر شکل گرفت و حدود ۴۸ جلسه برگزار کرد.</li>
+      <li><b>۵ دی ۱۴۰۰</b>آخرین نسخه با نام «نظام تنظیم مقررات خدمات فضای مجازی» رونمایی شد.</li>
+    </ol>
+    <p class="note">این داستان را از منابعی مثل زومیت، چطور، ایسکانیوز و ویکی‌پدیا نوشتم که در برخی تاریخ‌ها با هم نمی‌خوانند. به همین دلیل دقیق‌ترین تاریخ‌ها را نه به روز، بلکه به ماه نوشتم. منابع این بخش نیمه‌رسمی یا رسانه‌ای‌اند و من نتوانستم متن رسمی مصوبه را ببینم. تا آنجا که منابع نشان می‌دهند، طرح به قانون نهایی تبدیل نشد؛ منتقدان می‌گویند ایده اینترنت چندسطحی آن بعدها از مسیری دیگر وارد عمل شد.</p>
+    <div class="links">
+      <a href="https://www.zoomit.ir/tech-iran/374302-safe-user-in-internet/" target="_blank" rel="noopener">زومیت</a>
+      <a href="https://www.chetor.com/246808-%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA/" target="_blank" rel="noopener">چطور</a>
+      <a href="https://www.iscanews.ir/news/1134505/%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%DA%86%D9%87-%D8%A7%D9%87%D8%AF%D8%A7%D9%81%DB%8C-%D8%B1%D8%A7-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF" target="_blank" rel="noopener">ایسکانیوز</a>
+      <a href="https://ictnews.ir/note/security/%DB%B6-%D9%BE%D8%B1%D8%AF%D9%87-%D8%A7%D8%B2-%D9%81%D8%B1%D8%A7%D8%B2-%D9%88-%D9%81%D8%B1%D9%88%D8%AF-%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA/" target="_blank" rel="noopener">آی‌سی‌تی نیوز</a>
+      <a href="https://en.wikipedia.org/wiki/Cyberspace_service_regulation_system" target="_blank" rel="noopener">Wikipedia (EN)</a>
+    </div>
+  </div>
+</section>
+
+<section class="spot" id="sim">
+  <div class="story">
+    <span class="badge">داستان چهار</span>
+    <h2>سیم‌کارت سفید و اینترنت پرو؛ وقتی اینترنت طبقاتی شد</h2>
+    <p>«سیم‌کارت سفید» اصطلاحی رسانه‌ای است برای خطوطی که از فیلترینگ معاف هستند. از نظر فنی، این دسترسی از راه «لیست سفید» در سطح مخابرات اعمال می‌شود. به نوشته ویکی‌پدیای فارسی، تا آذر ۱۴۰۴ حدود ۵۰ هزار سیم‌کارت بدون فیلتر به آمار غیررسمی فعال بوده و افشای این ماجرا نشان داد حساب‌های منسوب به افراد و نهادهای وابسته به حکومت از اینترنت بدون فیلتر استفاده می‌کردند. حتی سخنگوی دولت در واکنش به افشای سفید بودن سیم‌کارتش گفت: «مرا سفید کردند و به من ربطی نداشت». روزنامه‌نگاری به نام صدرا محقق نیز نوشت بدون اطلاعش سیم‌کارتش در جنگ ۱۲ روزه سفید شده بود.</p>
+    <svg class="tiers" viewBox="0 0 520 150" role="img" aria-label="دو لایه اینترنت">
+      <rect class="s-win" x="6" y="8" width="508" height="60" rx="14"/>
+      <rect class="s-win" x="6" y="82" width="508" height="60" rx="14"/>
+      <rect x="6" y="8" width="508" height="60" rx="14" fill="var(--c-open)" opacity="0.14"/>
+      <rect x="6" y="82" width="508" height="60" rx="14" fill="var(--c-cut)" opacity="0.12"/>
+      <text class="s-ink" x="500" y="36" font-size="15" font-weight="600" text-anchor="end" direction="rtl">لیست سفید؛ سیم‌کارت سفید و اینترنت پرو</text>
+      <text class="s-dim" x="500" y="56" font-size="12" text-anchor="end" direction="rtl">دسترسی با محدودیت کمتر، با مجوز یا پرداخت</text>
+      <text class="s-ink" x="500" y="110" font-size="15" font-weight="600" text-anchor="end" direction="rtl">اینترنت عادی</text>
+      <text class="s-dim" x="500" y="130" font-size="12" text-anchor="end" direction="rtl">فیلترینگ، کندی و قطعی بیشتر</text>
+    </svg>
+    <p>در آذر ۱۴۰۴، رئیس‌جمهور در روز دانشجو از دستور پایان دادن به این دسترسی ویژه خبر داد. اما طبق گزارش زومیت و دیجیاتو، بعد از حدود ۲۰ روز محدودیت، اینترنت بدون فیلتر برخی این خطوط دوباره برقرار شد و حتی برخی افرادی که خط خود را عادی کرده بودند دوباره سفید شدند. همین اتفاق سؤال ساده‌ای پیش کشید: چرا دستور رئیس‌جمهور اجرا نشد؟</p>
+    <p>بعد از قطع ۹۸ روزه ۱۴۰۴ و جنگ، سیاست از شکل غیررسمی به شکل رسمی رسید. طرح «اینترنت پرو» در اسفند ۱۴۰۴ در شورای عالی امنیت ملی تصویب شد. به گزارش شرق، محمدامین آقامیری، دبیر شورای عالی فضای مجازی، از آن حمایت ویژه کرد. از اوایل فروردین ۱۴۰۵ هم پیامک‌هایی برای احراز هویت در سامانه «هدی» فرستاده شد و دسترسی بر اساس حوزه کاری مثل مهندسان، پزشکان و وکلا دسته‌بندی شد. وزیر ارتباطات در ۲۵ فروردین ۱۴۰۵ گفت «اینترنت طبقاتی یا لیست سفید موضوعیتی ندارد» در حالی که بیش از ۴۵ روز اینترنت قطع بود و دسترسی قانونی محدود به دارندگان سیم‌کارت «سفید» یا «پرو» بود.</p>
+    <p>بازار سیاه هم شکل گرفت: طبق گزارش صدای آمریکا به نقل اقتصادنیوز، بسته ۵۰ گیگابایتی اینترنت پرو که قیمت رسمی‌اش حدود دو میلیون تومان بود در بازار سیاه تا حدود ۱۲ میلیون می‌رسید و قیمت «سیم‌کارت‌های سفید» بین ۴۴ تا ۱۲۰ میلیون تومان گزارش شد. رییس قوه قضاییه هم به دادستانی کل و سازمان بازرسی دستور بررسی نحوه واگذاری این خطوط را داد. سی‌ان‌ان نوشت اینترنت پرو شکاف میان فقیر و غنی را عمیق‌تر کرده است.</p>
+    <ol class="chron">
+      <li><b>۱۴۰۴؛ آذر</b>افشای سفیدبودن خطوط مسؤولان و نهادها؛ اعلام دستور رئیس‌جمهور.</li>
+      <li><b>۱۴۰۴؛ اسفند</b>تصویب اینترنت پرو در شورای عالی امنیت ملی؛ آغاز فروش «سیم‌کارت پرو» توسط یک اپراتور (هر گیگابایت اینترنت بدون فیلتر حدود ۴۰ هزار تومان گزارش شد).</li>
+      <li><b>۱۴۰۵؛ فروردین</b>پیامک احراز هویت در «هدی»؛ موضع رسمی وزیر ارتباطات علیه لیست سفید.</li>
+      <li><b>۱۴۰۵؛ اوایل اسفند به خرداد</b>بازار سیاه، دستور بازرسی قوه قضاییه، نقد مطبوعات و نهادهای صنفی.</li>
+    </ol>
+    <div class="links">
+      <a href="https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%85%E2%80%8C%DA%A9%D8%A7%D8%B1%D8%AA_%D8%B3%D9%81%DB%8C%D8%AF" target="_blank" rel="noopener">ویکی‌پدیا، سیم‌کارت سفید</a>
+      <a href="https://www.zoomit.ir/iran-news/456178-iran-restores-unfiltered-internet-white-sim-cards/" target="_blank" rel="noopener">زومیت</a>
+      <a href="https://digiato.com/iran-technology-news/white-simcards-return" target="_blank" rel="noopener">دیجیاتو</a>
+      <a href="https://ir.voanews.com/a/8149522.html" target="_blank" rel="noopener">صدای آمریکا</a>
+      <a href="https://www.sharghdaily.com/%D8%A8%D8%AE%D8%B4-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-100/1100117-%D8%B3%D9%87%D9%85%DB%8C%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C" target="_blank" rel="noopener">شرق</a>
+      <a href="https://tech.tavaana.org/iran-internet/internet-pro/" target="_blank" rel="noopener">تواناتک</a>
+    </div>
+    <p class="note">بیشتر این ارقام (مثل قیمت‌ها و تعداد خطوط) از رسانه‌ها و نه منابع رسمی آمده‌اند و قابل تأیید مستقل نیستند.</p>
+  </div>
+</section>
+
+<section class="sources">
+  <h2>منابع</h2>
+  <p>گزارش‌های فنی و پژوهشی که برای رویدادهای سال‌های اخیر از آن‌ها استفاده شده است.</p>
+  <ul>
+    <li><a href="https://blog.cloudflare.com/q1-2026-internet-disruption-summary/" target="_blank" rel="noopener">Cloudflare Radar: مرور اختلالات اینترنت در سه‌ماهه اول ۲۰۲۶</a><span>blog.cloudflare.com/q1-2026-internet-disruption-summary</span></li>
+    <li><a href="https://blog.cloudflare.com/iran-internet-partially-restored-may-2026/" target="_blank" rel="noopener">Cloudflare: بازگشت بخشی اینترنت ایران در مه ۲۰۲۶</a><span>blog.cloudflare.com/iran-internet-partially-restored-may-2026</span></li>
+    <li><a href="https://www.opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown/" target="_blank" rel="noopener">Associated Press / NPR: Iranians are back online after a monthslong shutdown</a><span>opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown</span></li>
+    <li><a href="https://arxiv.org/abs/2603.28753" target="_blank" rel="noopener">Aceto, Persico, Pescapè: Iran’s January 2026 Internet Shutdown</a><span>arxiv.org/abs/2603.28753</span></li>
+    <li><a href="https://www.petsymposium.org/foci/2026/foci-2026-0016.pdf" target="_blank" rel="noopener">FOCI 2026: اندازه‌گیری‌ها از داخل ایران در قطعی ژوئن ۲۰۲۵</a><span>petsymposium.org/foci/2026/foci-2026-0016.pdf</span></li>
+    <li><a href="https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%85%E2%80%8C%DA%A9%D8%A7%D8%B1%D8%AA_%D8%B3%D9%81%DB%8C%D8%AF" target="_blank" rel="noopener">ویکی‌پدیای فارسی: سیم‌کارت سفید</a></li>
+    <li><a href="https://ir.voanews.com/a/8149522.html" target="_blank" rel="noopener">صدای آمریکا: قیمت «سیم‌کارت سفید» تا ۱۲۰ میلیون تومان</a></li>
+    <li><a href="https://www.zoomit.ir/iran-news/458814-minister-internet-access-rights/" target="_blank" rel="noopener">زومیت: موضع وزیر ارتباطات درباره اینترنت طبقاتی</a></li>
+    <li><a href="https://tech.tavaana.org/iran-internet/internet-pro/" target="_blank" rel="noopener">تواناتک: اینترنت پرو</a></li>
+    <li><a href="https://www.iranintl.com/fa/202602279477" target="_blank" rel="noopener">ایران‌اینترنشنال: آغاز فروش «سیم‌کارت پرو»</a></li>
+    <li><a href="https://www.zoomit.ir/tech-iran/374302-safe-user-in-internet/" target="_blank" rel="noopener">زومیت: روند طرح صیانت</a></li>
+    <li><a href="https://www.chetor.com/246808-%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA/" target="_blank" rel="noopener">چطور: طرح صیانت و نام‌هایش</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Cyberspace_service_regulation_system" target="_blank" rel="noopener">Wikipedia: Cyberspace service regulation system</a></li>
+    <li><a href="https://www.rferl.org/a/1051161.html" target="_blank" rel="noopener">RFE/RL: Iran, Judiciary Orders Pro-Reform Website To Be Filtered</a><span>rferl.org/a/1051161.html</span></li>
+    <li><a href="https://rsf.org/en/conservatives-muzzle-internet-during-elections" target="_blank" rel="noopener">Reporters Without Borders: Conservatives muzzle the Internet during elections</a><span>rsf.org/en/conservatives-muzzle-internet-during-elections</span></li>
+    <li><a href="https://globalvoices.org/2005/12/21/iran-more-sites-filtered/" target="_blank" rel="noopener">Global Voices: Iran, More Sites Filtered</a><span>globalvoices.org/2005/12/21/iran-more-sites-filtered</span></li>
+    <li><a href="https://fa.wikipedia.org/wiki/%D8%B5%D9%81%D8%AD%D9%87_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%D9%87%D8%A7" target="_blank" rel="noopener">ویکی‌پدیای فارسی: صفحه پیوندها</a><span>fa.wikipedia.org/wiki/صفحه_پیوندها</span></li>
+    <li><a href="https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%B3%D9%88%D8%B1_%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D8%AF%D8%B1_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">ویکی‌پدیای فارسی: سانسور اینترنت در ایران</a><span>fa.wikipedia.org/wiki/سانسور_اینترنت_در_ایران</span></li>
+    <li><a href="https://www.wikiwand.com/fa/%D8%B5%D9%81%D8%AD%D9%87_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%D9%87%D8%A7" target="_blank" rel="noopener">Wikiwand: صفحه پیوندها</a><span>wikiwand.com/fa</span></li>
+    <li><a href="https://filter.watch/english/" target="_blank" rel="noopener">Filterwatch: پایش شبکه و گزارش‌های فیلترینگ ایران</a><span>filter.watch/english</span></li>
+    <li><a href="https://windscribe.com/censormap/iran" target="_blank" rel="noopener">Windscribe Censor Map: Iran</a><span>windscribe.com/censormap/iran</span></li>
+    <li><a href="https://freedomhouse.org/country/iran" target="_blank" rel="noopener">Freedom House: Freedom on the Net، گزارش ایران</a><span>freedomhouse.org/country/iran</span></li>
+    <li><a href="https://opennet.net/research/profiles/iran" target="_blank" rel="noopener">OpenNet Initiative: Iran Country Profile</a><span>opennet.net/research/profiles/iran</span></li>
+  </ul>
+  <p class="legal">نکته: ابزارهای دورزدن فیلتر در این صفحه فقط به‌عنوان بخشی از تاریخچه نام برده شده‌اند، نه آموزش یا توصیه. به گزارش Freedom House و Windscribe، استفاده از VPNهای بدون مجوز در ایران ممنوع است و قوانین اخیر برخی روش‌های ارتباطی را جرم‌انگاری کرده‌اند.</p>
+</section>
+
+<footer>ساخته شده توسط گروه <b>Elephandor</b></footer>
+
+<script>
+const categories = {
+  all: { label: "همه", tone: "var(--accent)" },
+  law: { label: "قانون و نهاد", tone: "var(--c-law)" },
+  block: { label: "فیلتر و مسدودسازی", tone: "var(--c-block)" },
+  cut: { label: "قطع و اختلال", tone: "var(--c-cut)" },
+  open: { label: "گشایش", tone: "var(--c-open)" }
+};
+
+const icons = {
+  law: '<svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9m14 12V9M3 9l9-6 9 6M9 21v-8m6 8v-8"/></svg>',
+  block: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>',
+  cut: '<svg viewBox="0 0 24 24"><path d="M12 3v9"/><path d="M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>',
+  open: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg>'
+};
+
+const events = [
+  { fa: "۱۳۷۲", en: "1993", cat: "open", title: "نخستین اتصال ایران به اینترنت", text: "پژوهشگاه دانش‌های بنیادی با اتصال به شبکه جهانی، ایران را وارد اینترنت کرد. در سال‌های بعد دسترسی عمومی از طریق شرکت‌های ارائه‌دهنده اینترنت گسترش یافت." },
+  { fa: "۱۳۸۰", en: "2001", cat: "law", title: "آغاز کنترل رسمی و تعطیلی کافی‌نت‌ها", text: "با رشد کافی‌نت‌ها، نهادهای رسمی مقررات سخت‌گیرانه‌ای برای ارائه‌دهندگان اینترنت تعیین کردند و بسیاری از کافی‌نت‌ها تعطیل شدند. فیلترینگ محتوا از همین دوره به سیاست رسمی تبدیل شد." },
+  { fa: "۱۳۸۲", en: "2003", cat: "block", title: "دوران وبلاگ و آغاز بازداشت وبلاگ‌نویسان", text: "وبلاگ‌نویسی فارسی به‌سرعت رشد کرد و هم‌زمان نخستین بازداشت‌های وبلاگ‌نویسان آغاز شد. گزارش‌های مستقل از فیلتر گسترده سایت‌های خبری و اجتماعی در همین سال‌ها منتشر شد." },
+  { fa: "دی ۱۳۸۲", en: "Jan 2004", cat: "block", title: "emrooz.ws؛ نخستین سایت اصلاح‌طلب فیلترشده", text: "چند هفته پیش از انتخابات مجلس، قوه قضاییه دستور فیلتر سایت «امروز» را داد؛ سایتی نزدیک به جناح پیشروی اصلاح‌طلبان که خبرهای دست‌اول و انحصاری منتشر می‌کرد. به گزارش رادیو فردا، این نخستین سایت هوادار اصلاحات بود که در داخل کشور مسدود شد.", link: "#emrooz" },
+  { fa: "۱۳۸۵", en: "2006", cat: "cut", title: "سقف ۱۲۸ کیلوبیت برای کاربران خانگی", text: "دولت سرعت اتصال کاربران خانگی را محدود کرد؛ سیاستی که انتشار ویدیو و محتوای حجیم را دشوار می‌کرد." },
+  { fa: "۱۳۸۸", en: "2009", cat: "law", title: "قانون جرایم رایانه‌ای و کارگروه تعیین مصادیق", text: "قانون جرایم رایانه‌ای تصویب شد و کارگروه تعیین مصادیق محتوای مجرمانه به مرجع اصلی تصمیم‌گیری درباره فیلترینگ تبدیل شد." },
+  { fa: "۱۳۸۸", en: "2009", cat: "block", title: "فیسبوک و توییتر؛ انتخابات و اعتراضات", text: "هم‌زمان با انتخابات ریاست‌جمهوری و اعتراضات پس از آن، فیسبوک و توییتر فیلتر شدند و سرعت اینترنت به‌شدت افت کرد." },
+  { fa: "فروردین ۱۳۸۹", en: "Apr 2010", cat: "block", title: "«پیوندها»؛ صفحه‌ای به جای سایت‌های مسدود", text: "صفحه مسدودی با طراحی جدید، پیام تبریک سال نو و فهرست ده‌ها سایت ایرانی را به کاربر نشان می‌داد و به زودی جزو پربازدیدترین صفحات ایران شد.", link: "#peyvandha" },
+  { fa: "اسفند ۱۳۹۰", en: "Mar 2012", cat: "law", title: "تأسیس شورای عالی فضای مجازی", text: "با فرمان رهبری، شورای عالی فضای مجازی برای سیاست‌گذاری کلان تشکیل شد. در همان دوره پروژه شبکه ملی اطلاعات شتاب گرفت و اختلال در ارتباطات رمزنگاری‌شده گزارش شد." },
+  { fa: "۱۳۹۲", en: "2013", cat: "open", title: "دسترسی کوتاه‌مدت به شبکه‌های اجتماعی", text: "با آغاز دولت یازدهم، برای مدتی کوتاه دسترسی به فیسبوک و توییتر ممکن شد و بحث رفع فیلتر وارد گفتمان رسمی شد." },
+  { fa: "۱۳۹۳", en: "2014", cat: "block", title: "احکام قضایی علیه پیام‌رسان‌ها", text: "وایبر فیلتر شد و برای واتساپ و اینستاگرام هم حکم قضایی صادر شد، اما دولت علناً با این رویکرد مخالفت کرد؛ نخستین نشانه اختلاف میان قوه قضاییه و دولت بر سر فیلترینگ." },
+  { fa: "دی ۱۳۹۶", en: "Jan 2018", cat: "cut", title: "اعتراضات دی؛ اینستاگرام و تلگرام مسدود", text: "در جریان اعتراضات سراسری، دسترسی به اینستاگرام و تلگرام به‌طور موقت قطع شد." },
+  { fa: "اردیبهشت ۱۳۹۷", en: "May 2018", cat: "block", title: "فیلتر تلگرام", text: "با حکم قضایی، تلگرام که ده‌ها میلیون کاربر ایرانی داشت مسدود شد و بسیاری از کاربران به ابزارهای دورزدن فیلتر روی آوردند." },
+  { fa: "آبان ۱۳۹۸", en: "Nov 2019", cat: "cut", title: "قطع سراسری اینترنت", text: "پس از اعتراضات به افزایش قیمت بنزین، اینترنت بین‌المللی حدود یک هفته تقریباً به‌طور کامل قطع شد و بازگشت آن تدریجی بود." },
+  { fa: "۱۴۰۰", en: "2021", cat: "law", title: "طرح صیانت از حقوق کاربران", text: "طرح مجلس برای ساماندهی فضای مجازی با انتقادهای گسترده درباره محدودسازی دسترسی و مدیریت پهنای باند بین‌المللی روبه‌رو شد.", link: "#siyanat" },
+  { fa: "۳۰ شهریور ۱۴۰۱", en: "Sep 2022", cat: "cut", title: "اعتراضات مهسا امینی؛ محدودیت گسترده", text: "اینستاگرام و واتساپ مسدود شدند، اینترنت موبایل در ساعت‌هایی قطع یا کند شد و فروشگاه‌های برنامه نیز دچار محدودیت شدند." },
+  { fa: "دی ۱۴۰۳", en: "Dec 2024", cat: "open", title: "رفع فیلتر واتساپ و گوگل‌پلی", text: "در دولت چهاردهم، رفع محدودیت واتساپ و گوگل‌پلی تصویب و اجرا شد؛ اما بخش بزرگی از پلتفرم‌های دیگر همچنان فیلتر ماندند." },
+  { fa: "۲۸ خرداد ۱۴۰۴", en: "18 Jun 2025", cat: "cut", title: "قطع اینترنت در جنگ ۱۲ روزه", text: "پس از حمله اسرائیل در ۱۳ ژوئن و اختلال‌های اولیه، اتصال بین‌المللی ایران از ۱۸ تا ۲۵ ژوئن به‌طور گسترده قطع شد." },
+  { fa: "آذر ۱۴۰۴", en: "Dec 2025", cat: "law", title: "افشای «سیم‌کارت‌های سفید»", text: "معلوم شد برخی خطوط موبایل به اینترنت بدون فیلتر دسترسی دارند؛ آمارهای غیررسمی از حدود ۵۰ هزار خط سخن می‌گفتند و رئیس‌جمهور از دستور به پایان دادن به این دسترسی ویژه خبر داد.", link: "#sim" },
+  { fa: "۱۸ دی ۱۴۰۴", en: "8 Jan 2026", cat: "cut", title: "خاموشی برنامه‌ریزی‌شده در اعتراضات", text: "در دوازدهمین روز اعتراضات سراسری، قطع تقریباً کامل اینترنت بین‌المللی و در مواردی داخلی اعمال شد. گزارش‌ها از اجرای برنامه‌ریزی‌شده با فیلتر و فهرست سفید حکایت دارند و هفته‌ها کمتر از ۵٪ کاربران به اینترنت جهانی متصل بودند." },
+  { fa: "۹ اسفند ۱۴۰۴", en: "28 Feb 2026", cat: "cut", title: "قطعی دوم؛ طولانی‌ترین خاموشی", text: "هم‌زمان با تشدید حملات نظامی، دومین قطع سراسری آغاز شد. در حدود ۸۸ روز اینترنت جهانی عملاً در دسترس نبود و دسترسی از ۵ خرداد ۱۴۰۵ (۲۶ مه ۲۰۲۶) با فیلترینگ سنگین بازگشت." },
+  { fa: "اسفند ۱۴۰۴", en: "Mar 2026", cat: "law", title: "«اینترنت پرو»؛ رسمی‌شدن اینترنت طبقاتی", text: "شورای عالی امنیت ملی طرح اینترنت پرو را تصویب کرد و یک اپراتور فروش «سیم‌کارت پرو» با اینترنت بدون فیلتر را آغاز کرد؛ در حالی که دولت با دسترسی طبقاتی مخالفت اعلام کرده بود.", link: "#sim" }
+];
+
+const deep = {
+  "1993|open": ["نخستین اتصال از طریق یک خط ارتباطی به خارج برقرار شد و دانشگاه‌ها و پژوهشگاه‌ها نخستین کاربران بودند. در سال‌های بعد شرکت‌های ارائه‌دهنده اینترنت پدید آمدند. هنوز فیلترینگ متمرکزی وجود نداشت و اینترنت گران و کند و نخبه‌محور بود.", "نیازی به ابزار دورزدن نبود؛ مانع اصلی هزینه و سرعت بود."],
+  "2001|law": ["هم‌زمان با رشد وبلاگ‌نویسی فارسی، نهادهای فرهنگی و قضایی مقررات سختگیرانه‌ای برای شرکت‌های ارائه‌دهنده اینترنت و کافی‌نت‌ها گذاشتند. بخش بزرگی از فیلتر در این دوره دست خود شرکت‌ها بود و فهرست مرکزی یکپارچه‌ای نداشتیم.", "وب‌پروکسی‌ها، آینه‌سایت‌ها و آدرس‌های جایگزین؛ فیلتر هنوز ساده بود."],
+  "2003|block": ["وبلاگ‌ها و رسانه‌های آنلاین نخستین بار به کانون تقابل تبدیل شدند. سینا مطلبی، روزنامه‌نگار و وبلاگ‌نویس، به گزارش رادیو فردا نخستین وبلاگ‌نویس زندانی‌شده به‌خاطر نوشته‌های وبی بود. پیام روشن بود: فضای آنلاین هم مشمول سانسور و پیگرد است.", "پروکسی‌های وب، آینه‌کردن وبلاگ‌ها روی میزبان‌های دیگر و ابزارهایی مثل Freegate و Ultrasurf که به‌تدریج رایج شدند."],
+  "Jan 2004|block": ["مسدودسازی «امروز» نشان داد فیلتر فقط ابزار اخلاقی نیست و در آستانه انتخابات به ابزار سیاسی تبدیل می‌شود. ماجرای کامل را در بخش پایین‌تر بخوان.", "به گفته مطلبی در همان زمان، راه‌های دورزدن فیلتر فراوان بود و سایت از خارج کشور هم باز می‌شد."],
+  "Apr 2010|block": ["از فروردین ۱۳۸۹ به‌جای صفحه ساده «دسترسی ممنوع»، صفحه‌ای نمایش داده می‌شد که هم‌زمان با پیام مسدودی و تبریک سال نو، ده‌ها سایت ایرانی را به کاربر معرفی می‌کرد. ماجرای کامل آن را در بخش «پیوندها» بخوان.", "در این دوره فیلترشکن‌های تجاری و ابزارهای رایگانی مثل Psiphon و Freegate برای کاربران ایرانی آشنا شده بود."],
+  "2006|cut": ["سقف ۱۲۸ کیلوبیت برای اتصال‌های خانگی دسترسی به ویدیو و دانلود حجیم را دشوار کرد. در همین سال‌ها فیلتر سایت‌های اشتراک ویدیو و شبکه‌های اجتماعی نیز گسترده‌تر شد و ابزارهای دورزدن رایج‌تر شدند.", "Freegate، Ultrasurf و Tor میان کاربران جدی‌تر شناخته می‌شدند؛ کندی خط، استفاده از آن‌ها را سخت می‌کرد."],
+  "2009|law": ["قانون جرایم رایانه‌ای مبنای قانونی فیلترینگ را مشخص کرد و کارگروه تعیین مصادیق محتوای مجرمانه، به ریاست دادستان کل کشور و با نمایندگانی از نهادهای مختلف، فهرست سایت‌های مسدود را تعیین می‌کرد. بعدها همین نهاد مالک وب‌سایت «پیوندها» شد.", "کاربران به VPNهای تجاری و ابزارهایی مثل Psiphon و Tor روی آوردند."],
+  "2009|block": ["انتخابات ریاست‌جمهوری ۱۳۸۸ و اعتراضات پس از آن اینترنت را به میدان نبرد تبدیل کرد. فیسبوک پیش از انتخابات و توییتر در جریان اعتراضات مسدود شد، سرعت اینترنت افت کرد و پیامک هم مختل شد. ویدیوهای تلفن همراه از طریق شبکه‌های اجتماعی به رسانه‌های جهانی می‌رسید.", "Psiphon، Tor، Freegate، Ultrasurf و VPNهای تجاری؛ فعالان کارزارهای راه‌اندازی پروکسی سازمان دادند."],
+  "Mar 2012|law": ["شورای عالی فضای مجازی با فرمان رهبری تشکیل شد تا سیاست‌گذاری کلان را از چند نهاد موازی به یک مرجع بسپارد. ایده شبکه ملی اطلاعات، یعنی زیرساخت داخلی مستقل‌تر از اینترنت جهانی، از همین دوره به پروژه اصلی تبدیل شد. گزارش‌ها از اختلال در اتصال‌های رمزنگاری‌شده حکایت داشت.", "پل‌های Tor، ابزارهای پنهان‌سازی پروتکل و VPNهای تجاری؛ هم‌زمان با سخت‌تر شدن شناسایی ترافیک رمزنگاری‌شده."],
+  "2013|open": ["دولت یازدهم با وعده کاهش فشار فیلترینگ روی کار آمد و مقام‌های رسمی در توییتر فعال شدند. اما تصمیم نهایی در نهادهای قضایی و امنیتی بود و این گشایش پایدار نماند.", "بسیاری از کاربران ابزارهای دورزدن را ادامه دادند؛ حتی مقام‌های رسمی هم از حساب‌های خود در شبکه‌های فیلترشده استفاده می‌کردند."],
+  "2014|block": ["پیام‌رسان‌ها جای پیامک را می‌گرفتند و فیلتر وایبر و سپس واتساپ و اینستاگرام محور اختلاف دولت و قوه قضاییه شد. دولت به هزینه اقتصادی و اجتماعی مسدودسازی اشاره می‌کرد؛ نهادهای قضایی بر حفظ فیلتر به دلیل محتوای «مجرمانه» تاکید داشتند.", "VPNهای موبایلی برای اندروید و آیفون؛ نخستین بار دورزدن فیلتر روی موبایل همگانی شد."],
+  "Jan 2018|cut": ["اعتراضات دی ۱۳۹۶ از مشهد آغاز شد و به شهرهای دیگر رسید. تلگرام و اینستاگرام که نقش اصلی در سازمان‌دهی و انتشار ویدیوها داشتند، به‌صورت موقت مسدود شدند و اینترنت موبایل هم محدودیت دید.", "پروکسی‌های MTProto تلگرام، VPN و ابزارهایی مثل Psiphon؛ بسیاری با نصب چند ابزار شانس دسترسی را بالا بردند."],
+  "May 2018|block": ["حکم قضایی فیلتر تلگرام در ۱۰ اردیبهشت ۱۳۹۷ با استدلال‌های امنیتی صادر شد. تلگرام ده‌ها میلیون کاربر ایرانی داشت و کانال‌های خبری، کسب‌وکارهای کوچک و گروه‌های کاری روی آن تکیه داشتند. بخشی به پیام‌رسان‌های داخلی مهاجرت کردند، اما بیشتر کاربران ماندند و فیلترشکن را فراگیر کردند. ویکی‌پدیای فارسی نیز می‌نویسد رتبه سایت «پیوندها» پس از فیلتر تلگرام و فراگیر شدن فیلترشکن به‌شدت سقوط کرد.", "نسخه‌های ایرانی تلگرام (تلگرام طلایی، هاتگرام) که سرورشان داخل کشور بود؛ VPNهای رایگان و پولی؛ پروکسی‌های MTProto؛ Psiphon و Tor؛ و به‌تدریج ابزارهای مبتنی بر Shadowsocks."],
+  "Nov 2019|cut": ["پس از افزایش ناگهانی قیمت بنزین در ۲۴ آبان ۱۳۹۸ و گسترش اعتراضات، اتصال به اینترنت جهانی تقریباً کامل قطع شد در حالی که شبکه داخلی تا حد زیادی کار می‌کرد. بازگشت اتصال تدریجی بود. کسب‌وکارهای آنلاین زیان دیدند و گزارش‌گری مستقل از اعتراضات تقریباً متوقف شد.", "در قطع کامل ابزار دورزدن بی‌اثر بود؛ فقط اتصال‌های خاص و محدود برخی نهادها باقی ماند."],
+  "2021|law": ["طرح صیانت از حقوق کاربران در فضای مجازی که پیش‌نویس‌اش در ۱۴۰۰ مطرح شد، مدیریت پهنای باند بین‌المللی را به نهادهای حاکمیتی می‌سپرد. منتقدان آن را زمینه اینترنت طبقاتی و نهادینه‌کردن فیلترینگ می‌دانستند.", "کاربران همچنان از VPN و ابزارهای مشابه برای دسترسی استفاده می‌کردند."],
+  "Sep 2022|cut": ["مرگ مهسا امینی در ۲۵ شهریور ۱۴۰۱ (۱۶ سپتامبر ۲۰۲۲) و اعتراضات سراسری با واکنش گسترده در اینستاگرام و واتساپ روبه‌رو شد. در ۳۰ شهریور هر دو مسدود شدند، اینترنت موبایل در ساعت‌هایی قطع یا کند شد و فروشگاه‌های برنامه محدود شدند.", "Snowflake (Tor)، Psiphon، Lantern، Shadowsocks، V2Ray و پروکسی سیگنال؛ تقاضا برای ابزارهای دورزدن به‌شدت بالا رفت."],
+  "Dec 2024|open": ["دولت پزشکیان وعده گشایش داد و نهادهای بالادستی با رفع فیلتر واتساپ و گوگل‌پلی موافقت کردند. این تغییر نشان داد برخی مسدودی‌ها قابل برگشت‌اند، اما شبکه‌هایی مانند اینستاگرام، تلگرام، توییتر و یوتیوب همچنان در فهرست ماندند.", "برای واتساپ و گوگل‌پلی دیگر نیازی به ابزار دورزدن نبود؛ برای باقی پلتفرم‌ها VPN هنوز رایج بود."],
+  "18 Jun 2025|cut": ["پس از حمله اسرائیل به ایران در ۱۳ ژوئن، اختلال‌های اولیه آغاز شد و از ۱۸ تا ۲۵ ژوئن اتصال بین‌المللی تقریباً قطع شد. پژوهش FOCI از داخل ایران ترافیک شبکه را اندازه گرفت و این نخستین نمونه از تکرار قطع سراسری در سال‌های اخیر بود.", "در قطع کامل تقریباً هیچ تونلی کار نمی‌کرد؛ برخی به ارتباط ماهواره‌ای روی آوردند و قانون ۲۰۲۵ بعدها استفاده از استارلینک را جرم‌انگاری کرد."],
+  "8 Jan 2026|cut": ["قطع دی ۱۴۰۴ به گزارش Filterwatch نه تصمیمی لحظه‌ای، بلکه متکی بر برنامه‌ریزی بود: در مرحله نخست شبکه ملی اطلاعات، سیم‌کارت‌های امتیازی و تلفن ثابت هم قطع شد. Cloudflare می‌گوید آدرس‌های IP از مسیریابی حذف نشدند و قطع از راه فیلتر و «فهرست سفید» انجام شد. در هفته سوم کمتر از ۵٪ کاربران به اینترنت جهانی وصل بودند و مقام‌ها از مدل اتصال محدود و مجاز سخن گفتند.", "چون بستن شبکه از راه فهرست سفید انجام شد، تونل‌های معمول عملاً کار نمی‌کردند؛ مقاله Aceto و همکاران روش‌های دورزدن را بررسی کرده است."],
+  "28 Feb 2026|cut": ["هم‌زمان با تشدید حملات نظامی در ۹ اسفند ۱۴۰۴، دومین قطع سراسری آغاز شد. به گزارش آسوشیتدپرس، نزدیک به ۹۰ میلیون نفر بیشتر سال ۲۰۲۶ را با اینترنت قطع‌شده گذراندند و جوانان شاغل در کارهای آنلاین درآمدشان را از دست دادند. حکومت این قطع را ضرورت جنگی خواند، و Carnegie آن را ابزاری سیاسی می‌داند. دسترسی از ۵ خرداد ۱۴۰۵ با فیلترینگ سنگین برگشت و کندکنندگی ادامه دارد.", "با فهرست سفید و ترافیک محدود، بیشتر ابزارها ناکارآمد شدند؛ دسترسی بازگشته هم با فیلتر سنگین و اینترنت طبقاتی همراه است."]
+};
+
+const deepHtml = (item) => {
+  const d = deep[`${item.en}|${item.cat}`];
+  if (!d) return "";
+  return `<details><summary>داستان کامل و راه‌های دورزدن</summary><p>${d[0]}</p><p class="tools"><b>دورزدن در این دوره:</b> ${d[1]}</p></details>`;
+};
+
+const timeline = document.getElementById("timeline");
+const filters = document.getElementById("filters");
+const counter = document.getElementById("count");
+
+const toFa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+events.forEach((item) => {
+  const el = document.createElement("article");
+  el.className = "event";
+  el.dataset.cat = item.cat;
+  el.style.setProperty("--tone", categories[item.cat].tone);
+  el.innerHTML = `
+    <div class="card">
+      <div class="date"><strong>${item.fa}</strong><span>${item.en}</span>${icons[item.cat]}</div>
+      <h3>${item.title}</h3>
+      <p>${item.text}</p>
+      ${item.link ? `<a class="more" href="${item.link}">ادامه داستان ↓</a>` : ""}
+      ${deepHtml(item)}
+      <span class="tag">${categories[item.cat].label}</span>
+    </div>`;
+  timeline.appendChild(el);
+  observer.observe(el);
+});
+
+counter.textContent = toFa(events.length);
+
+Object.entries(categories).forEach(([key, value]) => {
+  const chip = document.createElement("button");
+  chip.className = "chip" + (key === "all" ? " active" : "");
+  chip.textContent = value.label;
+  chip.addEventListener("click", () => {
+    filters.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+    chip.classList.add("active");
+    timeline.querySelectorAll(".event").forEach((el) => {
+      const visible = key === "all" || el.dataset.cat === key;
+      el.classList.toggle("hidden", !visible);
+      if (visible) el.classList.add("show");
+    });
+  });
+  filters.appendChild(chip);
+});
+</script>
+</body>
+</html>
